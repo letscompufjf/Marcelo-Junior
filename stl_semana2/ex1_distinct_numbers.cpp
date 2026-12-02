@@ -15,6 +15,6 @@ int main()
         v.insert(x);
     }
 
-    cout << v.size();
+    cout << v.size() << '\n';
     return 0;
 }
